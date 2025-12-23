@@ -16,7 +16,7 @@
 ---
 ### ⚙️ Languages & Tools
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,nodejs,postgres,mysql,mongodb,docker,git,idea"/> 
+  <img src="https://skillicons.dev/icons?i=java,dotnet,spring,nodejs,postgres,mysql,mongodb,docker,git,idea"/> 
 </p>
 
 <!-- <p align="center">

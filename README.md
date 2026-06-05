@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Chien</h1>
 <p align="center">
-  Backend Developer From Vietnam
+  Developer From Vietnam
 </p>
 
 ---
